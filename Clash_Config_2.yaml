@@ -779,6 +779,34 @@ rule-providers:
     format: yaml
 
 rules:
+  # ================= myTV SUPER 去广告 =================
+  # 1. TVB 自有广告与推送
+  # 说明：拦截 ads.cdn.tvb.com 后广告位可能黑屏 6-10 秒；若导致正片无法起播，请注释该行
+  - DOMAIN,ads.cdn.tvb.com,REJECT
+  # 用 SUFFIX 覆盖 i1.ads.vip.hk4.tvb.com 及同类子域名节点
+  - DOMAIN-SUFFIX,ads.vip.hk4.tvb.com,REJECT
+  - DOMAIN,tvb-message-center.appspot.com,REJECT
+  - DOMAIN,api.superstore.tvb.com,REJECT
+
+  # 2. Google 视频插播广告
+  # doubleclick.net 后缀已包含 pubads.g.doubleclick.net 与 googleads.g.doubleclick.net
+  # 若不想影响手机/电脑打开谷歌推广链接，可注释掉 doubleclick.net，仅启用下面两行精确域名
+  - DOMAIN-SUFFIX,doubleclick.net,REJECT
+  # - DOMAIN,pubads.g.doubleclick.net,REJECT
+  # - DOMAIN,googleads.g.doubleclick.net,REJECT
+  - DOMAIN-SUFFIX,doubleclickbygoogle.com,REJECT
+  - DOMAIN-SUFFIX,googlesyndication.com,REJECT
+  - DOMAIN-SUFFIX,admob.com,REJECT
+  - DOMAIN,gcdn.2mdn.net,REJECT
+  # 高误杀风险（易导致提示关闭广告拦截或无限转圈），默认注释
+  # - DOMAIN,imasdk.googleapis.com,REJECT
+
+  # 3. 行为追踪与统计
+  - DOMAIN,mytvsuperlimited.sc.omtrdc.net,REJECT
+  - DOMAIN,mobile-events.eservice.emarsys.net,REJECT
+  - DOMAIN-SUFFIX,umeng.com,REJECT
+  # =====================================================
+  
   - DOMAIN-SUFFIX,apps.apple.com,🚀 国外流量
   - DOMAIN-SUFFIX,sagepub.com,🚀 国外流量
   - PROCESS-PATH-REGEX,(?i)lenovo,DIRECT
