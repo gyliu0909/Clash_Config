@@ -1,7 +1,7 @@
 proxy-providers:
   airport2:
     type: http
-    url: https://llgapi.tannel.asia/s/1f2cf2df65a691d38b10a1f67dcefe21#%E6%B5%81%E9%87%8F%E5%85%89-llG%20New
+    url: https://sub.mitce.io/api/network-subscriptions/33d39afb9fe26f25163a30529017fac4fbaff1f045cb56b3450a728287d071cc
     interval: 86400
     health-check:
       enable: true
