@@ -804,7 +804,7 @@ rules:
   # ================= myTV SUPER 去广告 =================
   # 1. TVB 自有广告与推送
   # 说明：拦截 ads.cdn.tvb.com 后广告位可能黑屏 6-10 秒；若导致正片无法起播，请注释该行
-  - DOMAIN,ads.cdn.tvb.com,REJECT
+  # - DOMAIN,ads.cdn.tvb.com,REJECT
   # 用 SUFFIX 覆盖 i1.ads.vip.hk4.tvb.com 及同类子域名节点
   - DOMAIN-SUFFIX,ads.vip.hk4.tvb.com,REJECT
   - DOMAIN,tvb-message-center.appspot.com,REJECT
