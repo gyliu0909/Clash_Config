@@ -20,7 +20,7 @@ dns:
     default-nameserver: [223.5.5.5, 119.29.29.29, 114.114.114.114]
     enhanced-mode: fake-ip
     fake-ip-range: 198.18.0.1/16
-    fake-ip-filter: ['*.lan', 'localhost.ptlogin2.qq.com'，'*.r2.cloudflarestorage.com', 'registry.ollama.ai']
+    fake-ip-filter: ['*.lan', localhost.ptlogin2.qq.com]
     use-hosts: true
     respect-rules: true
     proxy-server-nameserver: [223.5.5.5, 119.29.29.29, 114.114.114.114,'https://dns.alidns.com/dns-query', 'https://doh.pub/dns-query', 'tls://dot.pub']
