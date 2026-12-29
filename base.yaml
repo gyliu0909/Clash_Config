@@ -769,6 +769,8 @@ rule-providers:
     format: yaml
 
 rules:
+  - DOMAIN-SUFFIX,algoad.hkai.io,REJECT
+  
   # ================= myTV SUPER 去广告 =================
   # 1. TVB 自有广告与推送
   # 说明：拦截 ads.cdn.tvb.com 后广告位可能黑屏 6-10 秒；若导致正片无法起播，请注释该行
