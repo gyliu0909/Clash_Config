@@ -20,7 +20,7 @@ dns:
     default-nameserver: [223.5.5.5, 119.29.29.29, 114.114.114.114]
     enhanced-mode: fake-ip
     fake-ip-range: 198.18.0.1/16
-    fake-ip-filter: ['*.lan', localhost.ptlogin2.qq.com]
+    fake-ip-filter: ['*.lan', localhost.ptlogin2.qq.com，'*.r2.cloudflarestorage.com', registry.ollama.ai]
     use-hosts: true
     respect-rules: true
     proxy-server-nameserver: [223.5.5.5, 119.29.29.29, 114.114.114.114,'https://dns.alidns.com/dns-query', 'https://doh.pub/dns-query', 'tls://dot.pub']
@@ -779,6 +779,8 @@ rule-providers:
     format: yaml
 
 rules:
+  - DOMAIN-SUFFIX,algoad.hkai.io,REJECT
+  
   # ================= myTV SUPER 去广告 =================
   # 1. TVB 自有广告与推送
   # 说明：拦截 ads.cdn.tvb.com 后广告位可能黑屏 6-10 秒；若导致正片无法起播，请注释该行
