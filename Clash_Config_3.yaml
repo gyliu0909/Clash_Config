@@ -98,7 +98,7 @@ proxy-groups:
     tolerance: 50
     use:
       - airport3
-    include-filter: "Mitce"
+    include-filter: "(?i)Mitce"
   - name: 飞鸟云
     type: url-test
     url: https://i.ytimg.com/generate_204
@@ -106,7 +106,7 @@ proxy-groups:
     tolerance: 50
     use:
       - airport3
-    include-filter: "飞鸟云"
+    include-filter: "(?i)飞鸟云"
   - name: 🎓 科研工作
     type: select
     proxies:
