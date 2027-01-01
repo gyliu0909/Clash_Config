@@ -91,6 +91,22 @@ proxy-groups:
     use:
       - airport1
     exclude-filter: "(?i)客户端|节点|流量|到期|剩余|重置|官网|群组|通知|公告|说明|地址|发布|频道|联系|客服|维护|订阅|更新|过期|账户|有效|签到|提示|指南|购买|套餐|推广|失效|Emby|aff|Tip|Note|Info|Website|Contact|Notice|Group|Plan|Expire|Reset|Used|Left|Traffic|Order|Site|Register|Account|Join|Telegram|Bot|http"
+  - name: Mitce
+    type: url-test
+    url: https://i.ytimg.com/generate_204
+    interval: 180
+    tolerance: 50
+    use:
+      - airport1
+    include-filter: "Mitce"
+  - name: 飞鸟云
+    type: url-test
+    url: https://i.ytimg.com/generate_204
+    interval: 180
+    tolerance: 50
+    use:
+      - airport1
+    include-filter: "飞鸟云"
   - name: 🎓 科研工作
     type: select
     proxies:
@@ -110,6 +126,8 @@ proxy-groups:
       - 🇺🇸 美国节点
       - 🚀 手动选择1
       - 🚀 手动选择2
+      - Mitce
+      - 飞鸟云
   - name: 📲 Telegram
     type: select
     proxies:
@@ -122,6 +140,8 @@ proxy-groups:
       - 🇺🇸 美国节点
       - 🚀 手动选择1
       - 🚀 手动选择2
+      - Mitce
+      - 飞鸟云
   - name: 📺 Bilibili
     type: select
     proxies:
@@ -143,6 +163,8 @@ proxy-groups:
       - 🚀 手动选择2
       - 🔯 故障转移
       - 🔮 负载均衡
+      - Mitce
+      - 飞鸟云
   - name: 💽 ParamountPlus
     type: select
     proxies:
@@ -156,6 +178,8 @@ proxy-groups:
       - 🇺🇸 美国节点
       - 🚀 手动选择1
       - 🚀 手动选择2
+      - Mitce
+      - 飞鸟云
   - name: 🍍 Hulu
     type: select
     proxies:
@@ -169,6 +193,8 @@ proxy-groups:
       - 🇺🇸 美国节点
       - 🚀 手动选择1
       - 🚀 手动选择2
+      - Mitce
+      - 飞鸟云
   - name: 📀 PrimeVideo
     type: select
     proxies:
@@ -182,6 +208,8 @@ proxy-groups:
       - 🇺🇸 美国节点
       - 🚀 手动选择1
       - 🚀 手动选择2
+      - Mitce
+      - 飞鸟云
   - name: 🎦 HBO
     type: select
     proxies:
@@ -195,6 +223,8 @@ proxy-groups:
       - 🇺🇸 美国节点
       - 🚀 手动选择1
       - 🚀 手动选择2
+      - Mitce
+      - 飞鸟云
   - name: 🚩 社交平台IP归属地
     type: select
     proxies:
@@ -207,6 +237,8 @@ proxy-groups:
       - 🇺🇸 美国节点
       - 🚀 手动选择1
       - 🚀 手动选择2
+      - Mitce
+      - 飞鸟云
   - name: 🎥 Netflix
     type: select
     proxies:
@@ -220,6 +252,8 @@ proxy-groups:
       - 🇺🇸 美国节点
       - 🚀 手动选择1
       - 🚀 手动选择2
+      - Mitce
+      - 飞鸟云
   - name: 🎥 DisneyPlus
     type: select
     proxies:
@@ -233,6 +267,8 @@ proxy-groups:
       - 🇺🇸 美国节点
       - 🚀 手动选择1
       - 🚀 手动选择2
+      - Mitce
+      - 飞鸟云
   - name: 🎬 EMBY
     type: select
     proxies:
@@ -246,6 +282,8 @@ proxy-groups:
       - 🇺🇸 美国节点
       - 🚀 手动选择1
       - 🚀 手动选择2
+      - Mitce
+      - 飞鸟云
   - name: 🎵 TikTok
     type: select
     proxies:
@@ -259,6 +297,8 @@ proxy-groups:
       - 🇺🇸 美国节点
       - 🚀 手动选择1
       - 🚀 手动选择2
+      - Mitce
+      - 飞鸟云
   - name: 🎵 Spotify
     type: select
     proxies:
@@ -272,6 +312,8 @@ proxy-groups:
       - 🇺🇸 美国节点
       - 🚀 手动选择1
       - 🚀 手动选择2
+      - Mitce
+      - 飞鸟云
   - name: 📺 巴哈姆特
     type: select
     proxies:
@@ -285,6 +327,8 @@ proxy-groups:
       - 🇺🇸 美国节点
       - 🚀 手动选择1
       - 🚀 手动选择2
+      - Mitce
+      - 飞鸟云
   - name: 🌍 国外媒体
     type: select
     proxies:
@@ -294,6 +338,8 @@ proxy-groups:
       - 🚀 手动选择2
       - 🔯 故障转移
       - 🔮 负载均衡
+      - Mitce
+      - 飞鸟云
   - name: 🌏 国内媒体
     type: select
     proxies:
@@ -333,6 +379,8 @@ proxy-groups:
       - 🇸🇬 新加坡节点
       - 🇯🇵 日本节点
       - 🇺🇸 美国节点
+      - Mitce
+      - 飞鸟云
   - name: 🎯 国内流量
     type: select
     proxies:
