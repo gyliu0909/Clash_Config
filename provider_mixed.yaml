@@ -8,7 +8,7 @@ proxy-providers:
       interval: 600
       url:  https://www.gstatic.com/generate_204
     override:
-      additional-prefix: "[超实惠]"
+      additional-prefix: "[Mitce]"
   airport3:
     type: http
     url: https://2313.908970.xyz/api/v1/client/subscribe?token=0fd79c27d16ebfce0231fd7b98283f7b
