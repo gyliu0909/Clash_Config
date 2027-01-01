@@ -1,7 +1,7 @@
 proxy-providers:
   airport1:
     type: http
-    url: https://sub01.fkknet.cn/api/v1/client/subscribe?token=fdac89efeaaa5679e26213fc80241537
+    url: https://sub.mitce.io/api/network-subscriptions/33d39afb9fe26f25163a30529017fac4fbaff1f045cb56b3450a728287d071cc
     interval: 86400
     health-check:
       enable: true
@@ -11,7 +11,7 @@ proxy-providers:
       additional-prefix: "[超实惠]"
   airport3:
     type: http
-    url: https://b3.342242.icu/api/v1/client/subscribe?token=0fd79c27d16ebfce0231fd7b98283f7b
+    url: https://2313.908970.xyz/api/v1/client/subscribe?token=0fd79c27d16ebfce0231fd7b98283f7b
     interval: 86400
     health-check:
       enable: true
