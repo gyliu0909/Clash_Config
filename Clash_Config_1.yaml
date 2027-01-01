@@ -98,7 +98,7 @@ proxy-groups:
     tolerance: 50
     use:
       - airport1
-    include-filter: "(?i)Mitce"
+    exclude-filter: "(?i)飞鸟云|客户端|节点|流量|到期|剩余|重置|官网|群组|通知|公告|说明|地址|发布|频道|联系|客服|维护|订阅|更新|过期|账户|有效|签到|提示|指南|购买|套餐|推广|失效|Emby|aff|Tip|Note|Info|Website|Contact|Notice|Group|Plan|Expire|Reset|Used|Left|Traffic|Order|Site|Register|Account|Join|Telegram|Bot|http"
   - name: 飞鸟云
     type: url-test
     url: https://i.ytimg.com/generate_204
@@ -106,7 +106,7 @@ proxy-groups:
     tolerance: 50
     use:
       - airport1
-    include-filter: "(?i)飞鸟云"
+    exclude-filter: "(?i)Mitce|客户端|节点|流量|到期|剩余|重置|官网|群组|通知|公告|说明|地址|发布|频道|联系|客服|维护|订阅|更新|过期|账户|有效|签到|提示|指南|购买|套餐|推广|失效|Emby|aff|Tip|Note|Info|Website|Contact|Notice|Group|Plan|Expire|Reset|Used|Left|Traffic|Order|Site|Register|Account|Join|Telegram|Bot|http"
   - name: 🎓 科研工作
     type: select
     proxies:
